@@ -1,8 +1,10 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/cat-dark.gif">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/cat-light.gif">
-  <img alt="Bongo Cat" src="./assets/cat-light.gif" width="180">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Serene Pixel Meadow Animated Banner" src="./assets/banner-light.svg" width="100%">
 </picture>
+
+<br/>
 
 ### Hi, I'm Prinson
 
