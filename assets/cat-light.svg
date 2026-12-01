@@ -1,0 +1,582 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 206" width="100%" role="img" aria-label="Animated ASCII Cat">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="798" height="204" rx="10" />
+    </clipPath>
+  </defs>
+  <style>
+    .mono {
+      font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+      font-size: 14.5px;
+      font-weight: 600;
+      white-space: pre;
+    }
+    .title {
+      font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .muted {
+      font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+      font-size: 12px;
+      fill: #57606a;
+    }
+    .cat { fill: #0d1117; }
+    .eye { fill: #ea580c; }
+    .accent { fill: #ea580c; }
+    .floor { fill: #afb8c1; }
+    @keyframes kf-sleep_1 {
+      0% { opacity: 1; }
+      5% { opacity: 0; }
+      10% { opacity: 1; }
+      15% { opacity: 0; }
+      98% { opacity: 1; }
+      100% { opacity: 1; }
+    }
+    .f-sleep_1 {
+      opacity: 0;
+      animation: kf-sleep_1 20s steps(1, end) infinite;
+    }
+    @keyframes kf-sleep_2 {
+      0% { opacity: 0; }
+      5% { opacity: 1; }
+      10% { opacity: 0; }
+      15% { opacity: 1; }
+      20% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-sleep_2 {
+      opacity: 0;
+      animation: kf-sleep_2 20s steps(1, end) infinite;
+    }
+    @keyframes kf-wake_1 {
+      0% { opacity: 0; }
+      20% { opacity: 1; }
+      25% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-wake_1 {
+      opacity: 0;
+      animation: kf-wake_1 20s steps(1, end) infinite;
+    }
+    @keyframes kf-wake_2 {
+      0% { opacity: 0; }
+      25% { opacity: 1; }
+      30% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-wake_2 {
+      opacity: 0;
+      animation: kf-wake_2 20s steps(1, end) infinite;
+    }
+    @keyframes kf-wake_3 {
+      0% { opacity: 0; }
+      30% { opacity: 1; }
+      34% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-wake_3 {
+      opacity: 0;
+      animation: kf-wake_3 20s steps(1, end) infinite;
+    }
+    @keyframes kf-stretch_1 {
+      0% { opacity: 0; }
+      34% { opacity: 1; }
+      41% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-stretch_1 {
+      opacity: 0;
+      animation: kf-stretch_1 20s steps(1, end) infinite;
+    }
+    @keyframes kf-stretch_2 {
+      0% { opacity: 0; }
+      41% { opacity: 1; }
+      48% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-stretch_2 {
+      opacity: 0;
+      animation: kf-stretch_2 20s steps(1, end) infinite;
+    }
+    @keyframes kf-walk_r_1 {
+      0% { opacity: 0; }
+      48% { opacity: 1; }
+      49.500% { opacity: 0; }
+      54% { opacity: 1; }
+      55.500% { opacity: 0; }
+      60% { opacity: 1; }
+      61.500% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-walk_r_1 {
+      opacity: 0;
+      animation: kf-walk_r_1 20s steps(1, end) infinite;
+    }
+    @keyframes kf-walk_r_2 {
+      0% { opacity: 0; }
+      49.500% { opacity: 1; }
+      51% { opacity: 0; }
+      55.500% { opacity: 1; }
+      57% { opacity: 0; }
+      61.500% { opacity: 1; }
+      63% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-walk_r_2 {
+      opacity: 0;
+      animation: kf-walk_r_2 20s steps(1, end) infinite;
+    }
+    @keyframes kf-walk_r_3 {
+      0% { opacity: 0; }
+      51% { opacity: 1; }
+      52.500% { opacity: 0; }
+      57% { opacity: 1; }
+      58.500% { opacity: 0; }
+      63% { opacity: 1; }
+      64.500% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-walk_r_3 {
+      opacity: 0;
+      animation: kf-walk_r_3 20s steps(1, end) infinite;
+    }
+    @keyframes kf-walk_r_4 {
+      0% { opacity: 0; }
+      52.500% { opacity: 1; }
+      54% { opacity: 0; }
+      58.500% { opacity: 1; }
+      60% { opacity: 0; }
+      64.500% { opacity: 1; }
+      66% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-walk_r_4 {
+      opacity: 0;
+      animation: kf-walk_r_4 20s steps(1, end) infinite;
+    }
+    @keyframes kf-play_1 {
+      0% { opacity: 0; }
+      66% { opacity: 1; }
+      70.500% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-play_1 {
+      opacity: 0;
+      animation: kf-play_1 20s steps(1, end) infinite;
+    }
+    @keyframes kf-play_2 {
+      0% { opacity: 0; }
+      70.500% { opacity: 1; }
+      74% { opacity: 0; }
+      78% { opacity: 1; }
+      82% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-play_2 {
+      opacity: 0;
+      animation: kf-play_2 20s steps(1, end) infinite;
+    }
+    @keyframes kf-play_3 {
+      0% { opacity: 0; }
+      74% { opacity: 1; }
+      78% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-play_3 {
+      opacity: 0;
+      animation: kf-play_3 20s steps(1, end) infinite;
+    }
+    @keyframes kf-play_4 {
+      0% { opacity: 0; }
+      82% { opacity: 1; }
+      86% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-play_4 {
+      opacity: 0;
+      animation: kf-play_4 20s steps(1, end) infinite;
+    }
+    @keyframes kf-walk_l_1 {
+      0% { opacity: 0; }
+      86% { opacity: 1; }
+      87.125% { opacity: 0; }
+      90.500% { opacity: 1; }
+      91.625% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-walk_l_1 {
+      opacity: 0;
+      animation: kf-walk_l_1 20s steps(1, end) infinite;
+    }
+    @keyframes kf-walk_l_2 {
+      0% { opacity: 0; }
+      87.125% { opacity: 1; }
+      88.250% { opacity: 0; }
+      91.625% { opacity: 1; }
+      92.750% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-walk_l_2 {
+      opacity: 0;
+      animation: kf-walk_l_2 20s steps(1, end) infinite;
+    }
+    @keyframes kf-walk_l_3 {
+      0% { opacity: 0; }
+      88.250% { opacity: 1; }
+      89.375% { opacity: 0; }
+      92.750% { opacity: 1; }
+      93.875% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-walk_l_3 {
+      opacity: 0;
+      animation: kf-walk_l_3 20s steps(1, end) infinite;
+    }
+    @keyframes kf-walk_l_4 {
+      0% { opacity: 0; }
+      89.375% { opacity: 1; }
+      90.500% { opacity: 0; }
+      93.875% { opacity: 1; }
+      95% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-walk_l_4 {
+      opacity: 0;
+      animation: kf-walk_l_4 20s steps(1, end) infinite;
+    }
+    @keyframes kf-settle {
+      0% { opacity: 0; }
+      95% { opacity: 1; }
+      98% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .f-settle {
+      opacity: 0;
+      animation: kf-settle 20s steps(1, end) infinite;
+    }
+    @keyframes kf-st-sleep {
+      0% { opacity: 1; }
+      20% { opacity: 0; }
+      95% { opacity: 1; }
+      100% { opacity: 1; }
+    }
+    .st-sleep {
+      opacity: 0;
+      animation: kf-st-sleep 20s steps(1, end) infinite;
+    }
+    @keyframes kf-st-wake {
+      0% { opacity: 0; }
+      20% { opacity: 1; }
+      34% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .st-wake {
+      opacity: 0;
+      animation: kf-st-wake 20s steps(1, end) infinite;
+    }
+    @keyframes kf-st-stretch {
+      0% { opacity: 0; }
+      34% { opacity: 1; }
+      48% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .st-stretch {
+      opacity: 0;
+      animation: kf-st-stretch 20s steps(1, end) infinite;
+    }
+    @keyframes kf-st-walk {
+      0% { opacity: 0; }
+      48% { opacity: 1; }
+      66% { opacity: 0; }
+      86% { opacity: 1; }
+      95% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .st-walk {
+      opacity: 0;
+      animation: kf-st-walk 20s steps(1, end) infinite;
+    }
+    @keyframes kf-st-play {
+      0% { opacity: 0; }
+      66% { opacity: 1; }
+      86% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .st-play {
+      opacity: 0;
+      animation: kf-st-play 20s steps(1, end) infinite;
+    }
+    @keyframes cat-move {
+      0%, 48%   { transform: translateX(0px); }
+      66%       { transform: translateX(270px); }
+      70.5%     { transform: translateX(270px); }
+      72.5%     { transform: translateX(305px); }
+      74%       { transform: translateX(285px); }
+      78%       { transform: translateX(285px); }
+      80%       { transform: translateX(312px); }
+      82%, 86%  { transform: translateX(290px); }
+      95%, 100% { transform: translateX(0px); }
+    }
+    .cat-mover {
+      animation: cat-move 20s linear infinite;
+    }
+    @keyframes yarn-bounce {
+      0%, 70.5% { transform: translate(0px, 0px); }
+      72%       { transform: translate(35px, -38px); }
+      73.8%     { transform: translate(62px, 0px); }
+      75%       { transform: translate(48px, -16px); }
+      76.5%     { transform: translate(32px, 0px); }
+      78%       { transform: translate(18px, -8px); }
+      79.5%     { transform: translate(8px, 0px); }
+      81%       { transform: translate(35px, -28px); }
+      83%       { transform: translate(12px, 0px); }
+      84.5%     { transform: translate(3px, -6px); }
+      86%, 100% { transform: translate(0px, 0px); }
+    }
+    .yarn-mover {
+      animation: yarn-bounce 20s ease-out infinite;
+    }
+    @keyframes zzz-show {
+      0%    { opacity: 1; }
+      20%   { opacity: 0; }
+      96%   { opacity: 1; }
+      100%  { opacity: 1; }
+    }
+    .zzz-wrap {
+      animation: zzz-show 20s steps(1, end) infinite;
+    }
+    @keyframes z-float-1 {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.25; }
+      40%      { transform: translate(4px, -10px); opacity: 1; }
+      85%      { transform: translate(8px, -22px); opacity: 0; }
+    }
+    @keyframes z-float-2 {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0; }
+      25%      { transform: translate(3px, -6px); opacity: 0.9; }
+      75%      { transform: translate(9px, -20px); opacity: 0; }
+    }
+    .z1 { animation: z-float-1 2.4s ease-in-out infinite; }
+    .z2 { animation: z-float-2 2.4s ease-in-out 0.8s infinite; }
+    .z3 { animation: z-float-1 2.4s ease-in-out 1.6s infinite; }
+  </style>
+
+  <!-- Block Container -->
+  <rect x="1" y="1" width="798" height="204" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2" />
+
+  <!-- Terminal Header Strip -->
+  <g clip-path="url(#card-clip)">
+    <rect x="1" y="1" width="798" height="36" fill="#eaeef2" />
+    <line x1="1" y1="37" x2="799" y2="37" stroke="#d0d7de" stroke-width="1" />
+  </g>
+  <circle cx="24" cy="19" r="5" fill="#cf222e" opacity="0.85" />
+  <circle cx="42" cy="19" r="5" fill="#bf8700" opacity="0.85" />
+  <circle cx="60" cy="19" r="5" fill="#1a7f37" opacity="0.85" />
+  <text x="78" y="23" class="title" fill="#57606a">black-cat.ascii</text>
+
+  <!-- Dynamic Status Indicator -->
+  <text x="778" y="24" text-anchor="end" class="mono muted st-sleep" xml:space="preserve">zZz&#160;&#160;sleeping</text>
+  <text x="778" y="24" text-anchor="end" class="mono muted st-wake" xml:space="preserve">waking&#160;up...</text>
+  <text x="778" y="24" text-anchor="end" class="mono muted st-stretch" xml:space="preserve">big&#160;stretch!</text>
+  <text x="778" y="24" text-anchor="end" class="mono muted st-walk" xml:space="preserve">strolling...</text>
+  <text x="778" y="24" text-anchor="end" class="mono muted st-play" xml:space="preserve">playing!</text>
+
+  <!-- ASCII Floor -->
+  <text x="400" y="191" text-anchor="middle" class="mono floor" xml:space="preserve">------------------------------------------------------------------------------------</text>
+
+  <!-- Sleeping Zzz Particles -->
+  <g class="zzz-wrap">
+    <text x="176" y="102" class="mono muted z1">z</text>
+    <text x="190" y="88" class="mono accent z2">Z</text>
+    <text x="206" y="74" class="mono muted z3">z</text>
+  </g>
+
+  <!-- Yarn Ball -->
+  <g class="yarn-mover">
+    <text x="642" y="176" class="mono accent" xml:space="preserve">(@)<tspan class="floor">~~</tspan></text>
+  </g>
+
+  <!-- Animated ASCII Cat -->
+  <g class="cat-mover">
+    <g class="f-sleep_1">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;____&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;=(&#160;-&#160;.&#160;-&#160;)=/####\&#160;&#160;_&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;(########V######\/&#160;)&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;((###((###(________/&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-sleep_2">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;_____&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/\___/\&#160;/#####\&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;=(&#160;-&#160;.&#160;-&#160;)=######\&#160;_&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;(########V######\/&#160;)&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;((###((###(________/&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-wake_1">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;=(&#160;<tspan class="eye">o</tspan>&#160;.&#160;-&#160;)=&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;/#######\____&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;(#############\&#160;&#160;&#160;_&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;((###((###(____\_/&#160;)&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-wake_2">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;=(&#160;-&#160;<tspan class="accent">O</tspan>&#160;-&#160;)=&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;/#######\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;|#########\____&#160;&#160;&#160;/\&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;|##############\_/&#160;/&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;((###((###(_______/&#160;&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-wake_3">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;=(&#160;&#160;<tspan class="eye">o</tspan>&#160;.&#160;<tspan class="eye">o</tspan>)=&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/#######\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;|#########\___&#160;&#160;&#160;&#160;_&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;|#############\__/&#160;)&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;((##((###(________/&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-stretch_1">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;_&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;(&#160;\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;&#160;&#160;\&#160;\&#160;&#160;&#160;____&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;\&#160;\_/####\&#160;&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;\########\___(&#160;^&#160;.&#160;^&#160;)=&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;\####/\##############\__</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;((__/&#160;&#160;\_______((___((__)</text>
+    </g>
+    <g class="f-stretch_2">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;_&#160;&#160;&#160;&#160;&#160;_____&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;(&#160;\&#160;&#160;&#160;/#####\&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;&#160;&#160;\&#160;\_/#######\__(&#160;^&#160;.&#160;^&#160;)=&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;\#############\######/&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;|###/&#160;&#160;&#160;&#160;&#160;\####|&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;|##|&#160;&#160;&#160;&#160;&#160;&#160;&#160;|##|&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;((_)&#160;&#160;&#160;&#160;&#160;&#160;&#160;((_)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-walk_r_1">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;_&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;(&#160;\&#160;&#160;&#160;&#160;_________(&#160;<tspan class="eye">o</tspan>&#160;.&#160;<tspan class="eye">o</tspan>&#160;)=&#160;&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;\&#160;\__/##########\#####/&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;\###############\###/&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;/##/&#160;\##\&#160;&#160;&#160;/##/&#160;\##\&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;((_/&#160;&#160;&#160;\_))&#160;((_/&#160;&#160;&#160;\_))&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-walk_r_2">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;_&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;&#160;(&#160;\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;\&#160;\&#160;&#160;________(&#160;<tspan class="eye">o</tspan>&#160;.&#160;<tspan class="eye">o</tspan>&#160;)=&#160;&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;\&#160;\/#########\#####/&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;\############\###/&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;|##|((_/&#160;&#160;|##||##|&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;((_)&#160;&#160;&#160;&#160;&#160;&#160;((_)((_)&#160;&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-walk_r_3">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;&#160;__&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;&#160;(&#160;&#160;\&#160;&#160;_________(&#160;<tspan class="eye">o</tspan>&#160;.&#160;<tspan class="eye">o</tspan>&#160;)=&#160;&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;&#160;\&#160;&#160;\/##########\#####/&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;\##############\###/&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;\##\&#160;/##/&#160;&#160;&#160;\##\&#160;/##/&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;\_))((_/&#160;&#160;&#160;&#160;\_))((_/&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-walk_r_4">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;~_&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;(&#160;&#160;\&#160;&#160;&#160;_________(&#160;<tspan class="eye">o</tspan>&#160;.&#160;<tspan class="eye">o</tspan>&#160;)=&#160;&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;\&#160;&#160;\_/##########\#####/&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;\###############\###/&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;|##||##|&#160;&#160;&#160;&#160;&#160;|##|((_/&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;((_)((_)&#160;&#160;&#160;&#160;&#160;((_)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-play_1">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;~&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;_&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;(&#160;\&#160;&#160;&#160;&#160;_____&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;\&#160;\__/#####\&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;\##########\__(&#160;<tspan class="eye">*</tspan>&#160;.&#160;<tspan class="eye">*</tspan>&#160;)=&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;\####/\######\______&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;((__/&#160;&#160;\_____((___((_)&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-play_2">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;_&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;(&#160;\&#160;&#160;&#160;&#160;_________(&#160;^&#160;<tspan class="accent">o</tspan>&#160;^&#160;)=&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;&#160;\&#160;\__/##########\#####/_((_)</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;&#160;\###############\###/&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;\##/&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;\##\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;((_/&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;\_))&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-play_3">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan class="accent">*</tspan>&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;=(&#160;^&#160;w&#160;^&#160;)=&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;_&#160;&#160;&#160;&#160;&#160;&#160;/#######\_((_)&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;(&#160;\____/#########/&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;\##############|&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;((###((###(____)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-play_4">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;<tspan class="accent">*</tspan>&#160;&#160;&#160;&#160;&#160;<tspan class="accent">*</tspan>&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;=(&#160;^&#160;.&#160;^&#160;)=&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;/#######\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;_&#160;&#160;&#160;|#########\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;(&#160;\__|##########\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;\___((###((###((_)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-walk_l_1">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;_&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;&#160;=(&#160;<tspan class="eye">o</tspan>&#160;.&#160;<tspan class="eye">o</tspan>&#160;)_________&#160;&#160;&#160;&#160;/&#160;)&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;\#####/##########\__/&#160;/&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;\###/###############/&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;/##/&#160;\##\&#160;&#160;&#160;/##/&#160;\##\&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;((_/&#160;&#160;&#160;\_))&#160;((_/&#160;&#160;&#160;\_))&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-walk_l_2">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;_&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/&#160;)&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;&#160;=(&#160;<tspan class="eye">o</tspan>&#160;.&#160;<tspan class="eye">o</tspan>&#160;)_________&#160;&#160;/&#160;/&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;\#####/##########\/&#160;/&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;\###/#############/&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;\_))|##|&#160;&#160;&#160;|##||##|&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;((_)&#160;&#160;&#160;((_)((_)&#160;&#160;&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-walk_l_3">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;__&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;&#160;=(&#160;<tspan class="eye">o</tspan>&#160;.&#160;<tspan class="eye">o</tspan>&#160;)_________&#160;&#160;/&#160;&#160;)&#160;&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;\#####/##########\/&#160;&#160;/&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;\###/##############/&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;\##\&#160;/##/&#160;&#160;&#160;\##\&#160;/##/&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;\_))((_/&#160;&#160;&#160;&#160;\_))((_/&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-walk_l_4">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;_~&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;&#160;=(&#160;<tspan class="eye">o</tspan>&#160;.&#160;<tspan class="eye">o</tspan>&#160;)_________&#160;&#160;&#160;/&#160;&#160;)&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;\#####/##########\_/&#160;&#160;/&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;\###/###############/&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;|##||##|&#160;&#160;&#160;&#160;\_))|##|&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;((_)((_)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;((_)&#160;&#160;&#160;&#160;&#160;</text>
+    </g>
+    <g class="f-settle">
+      <text x="52" y="68" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="86" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="104" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="122" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;/\___/\&#160;&#160;&#160;____&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="140" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;=(&#160;~&#160;.&#160;~&#160;)=/####\&#160;&#160;_&#160;&#160;&#160;&#160;</text>
+      <text x="52" y="158" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;&#160;(########V######\/&#160;)&#160;&#160;&#160;</text>
+      <text x="52" y="176" class="mono cat" xml:space="preserve">&#160;&#160;&#160;&#160;&#160;&#160;((###((###(________/&#160;&#160;&#160;&#160;</text>
+    </g>
+  </g>
+</svg>

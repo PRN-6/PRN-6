@@ -1,3 +1,11 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cat-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cat-light.svg">
+  <img alt="Animated ASCII Cat" src="./assets/cat-light.svg" width="100%">
+</picture>
+
+<br/>
+
 ### Hi, I'm Prinson
 
 Just a Developer. Building simple, reliable software and exploring new ideas.
