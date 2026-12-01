@@ -1,10 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/cat-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/cat-light.svg">
-  <img alt="Animated ASCII Cat" src="./assets/cat-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cat-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cat-light.gif">
+  <img alt="Bongo Cat" src="./assets/cat-light.gif" width="180">
 </picture>
-
-<br/>
 
 ### Hi, I'm Prinson
 
