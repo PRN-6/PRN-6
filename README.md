@@ -6,6 +6,9 @@
 
 Just a Developer. Building simple, reliable software and exploring new ideas.
 
+"If I don't have to do it, I won't. If I haveto do it, I'll make it quick." 
+                                                                          - Houtarou Oreki
+
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=PRN-6&style=flat-square&label=visits&color=ea580c" alt="Profile Visits" />
